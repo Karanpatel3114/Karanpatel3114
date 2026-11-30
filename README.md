@@ -26,6 +26,7 @@
 
 | Project | What it does | Results |
 |---|---|---|
+| **[ToolSense](https://github.com/Karanpatel3114/toolsense)** · [Model on Hugging Face](https://huggingface.co/Karan3114/toolsense-phi4mini-gguf) | Microsoft's Phi-4-mini (3.8B) fine-tuned with QLoRA for reliable tool calling in AI agents: it picks the right tool and arguments, or correctly calls nothing. Controlled studies of data augmentation, LoRA rank and DPO; a 2.5 GB 4-bit GGUF served on CPU with JSON-schema-constrained decoding, drift monitoring and a CI evaluation gate. *PyTorch, Unsloth, TRL, PEFT, llama.cpp, FastAPI, Gradio, MLflow, W&B* | On a held-out test set of tools never seen in training: exact match 64.7% → 92.9% (Qwen3-8B, 2× larger: 65.7%); correct refusals 23.0% → 94.7%; 100% valid JSON; the 4-bit model keeps full accuracy |
 | **[JoinPilot](https://github.com/Karanpatel3114/joinpilot)** · [Live demo](https://joinpilot.vercel.app) | An AI agent that turns raw ERP tables and a plain-English requirement into a tested, human-approved data model: evidence-backed joins, guarded SQL views, automated integration checks, a KPI dashboard, plain-English questions and an MCP server. *FastAPI, LangGraph, DuckDB, Postgres, React* | 0.993 join F1 on held-out data (best baseline 0.868); 1,248 of 1,248 KPI values correct; 71 of 71 SQL attacks blocked |
 | **[SentinelDesk](https://github.com/Karanpatel3114/sentineldesk)** | Bilingual (English and German) AI triage for IT-support tickets: an explainable escalation gate, cross-lingual RAG and grounded reply drafts that must cite their sources. *Python, scikit-learn, FAISS, Gemini, FastAPI, React* | Routes 90.7% of high-priority incidents to a human on a 5,718-ticket holdout (classifier alone: 69.2%); 39 of 39 sampled drafts cite valid sources; 206 tests |
 
@@ -190,7 +191,7 @@
 
 <p align="center">
 🤖 Building and evaluating <strong>LLM agents</strong> honestly: evidence-backed decisions, guarded tools, human approval<br>
-🧠 Next up: <strong>fine-tuning a small open model with LoRA</strong> for document extraction, compared against an API model on accuracy, cost and speed<br>
+🧠 Recently shipped: <strong>ToolSense</strong>, a QLoRA fine-tuned Phi-4-mini for reliable tool calling (92.9% exact match on unseen tools)<br>
 📚 Spring 2027 coursework: <strong>Machine Learning</strong> and <strong>Foundations of Artificial Intelligence</strong><br>
 💼 Looking for <strong>Summer 2027 co-ops</strong> in AI engineering, data science and software engineering
 </p>
